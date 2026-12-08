@@ -16,5 +16,6 @@
   }
   var cf = document.createElement('script'); cf.defer = true; cf.src = 'https://static.cloudflareinsights.com/beacon.min.js';
   cf.setAttribute('data-cf-beacon', '{"token": "7cfa43a6599d4864b0059d9fb870e383"}'); document.head.appendChild(cf);
+  var um = document.createElement('script'); um.defer = true; um.src = 'https://umami.walander.co/script.js'; um.setAttribute('data-website-id', 'd2b5e11a-cf8c-45f7-945a-57ab3edf85f7'); document.head.appendChild(um);
   window.track = function (name, params) { try { gtag('event', name, params || {}); if (window.clarity) clarity('event', name); } catch (e) {} };
 })();
